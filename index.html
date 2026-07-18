@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+    <main class="min-h-screen bg-[#F7E5B7] flex justify-center items-center">
+
+        <section class="converter-card border flex flex-col justify-center items-center w-[420px] rounded-2xl gap-4 p-4 bg-gray-100">
+
+            <h1 class="text-3xl font-extrabold ">Currency Converter</h1>
+
+            <!-- Amount -->
+            <div class="amount-section  flex flex-col gap-2 w-full ">
+
+                <label for="amount">Enter Amount:</label>
+
+                <input
+                    type="number"
+                    id="amount"
+                    placeholder="Enter Amount"
+                    value="100"
+                    class="w-full border border-gray-300 rounded-xl px-4 py-3 outline-none focus:border-violet-500"
+                >
+
+            </div>
+
+            <!-- Currency Selection -->
+            <div class="currency-container flex justify-between items-center gap-6 ">
+
+                <!-- From -->
+                <div class="currency-box flex flex-col gap-2 ">
+
+                    <label>From</label>
+
+                    <div class="select-container border rounded-2xl flex  p-2">
+
+                        <img src="" alt="USA Flag"class="w-7 h-5 object-cover">
+
+                        <select id="from">
+                            <option value="USD">USD</option>
+                        </select>
+
+                    </div>
+
+                </div>
+
+                <!-- Swap -->
+                <div class="swap text-2xl flex ">
+
+                    <button>
+                        <i class="fa-solid fa-right-left"></i>
+                    </button>
+
+                </div>
+
+                <!-- To -->
+                <div class="currency-box">
+
+                    <label>To</label>
+
+                    <div class="select-container  border rounded-2xl flex p-2">
+
+                        <img src="" alt="India Flag" class="w-7 h-5 object-cover">
+
+                        <select id="to">
+                            <option value="INR">INR</option>
+                        </select>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Exchange Rate -->
+            <div class="exchange-rate mt-3 font-bold">
+                <p>1 USD = 80 INR</p>
+            </div>
+
+            <!-- Convert Button -->
+            <button class="w-full bg-gradient-to-r from-[#4F5BFF] via-[#6A4CFF] to-[#7C3AED] text-white py-3 rounded-xl font-semibold  active:scale-95 transition duration-300 ">
+                Get Exchange Rate
+            </button>
+
+        </section>
+
+    </main>
+<script src="script.js"></script>
+</body>
+</html>
