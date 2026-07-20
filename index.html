@@ -11,7 +11,7 @@
 </head>
 <body>
 
-    <main class="min-h-screen bg-[#F7E5B7] flex justify-center items-center">
+    <main class="min-h-screen bg-gradient-to-r from-[#4F5BFA] via-[#6A4CFF] to-[#7C3AED] flex justify-center items-center">
 
         <section class="converter-card border flex flex-col justify-center items-center w-[420px] rounded-2xl gap-4 p-4 bg-gray-100">
 
@@ -26,7 +26,7 @@
                     type="number"
                     id="amount"
                     placeholder="Enter Amount"
-                    value="100"
+                    value="1"
                     class="w-full border border-gray-300 rounded-xl px-4 py-3 outline-none focus:border-violet-500"
                 >
 
@@ -40,12 +40,12 @@
 
                     <label>From</label>
 
-                    <div class="select-container border rounded-2xl flex  p-2">
+                    <div class="select-container-from border rounded-2xl flex  p-2">
 
-                        <img src="" alt="USA Flag"class="w-7 h-5 object-cover">
+                        <img src="" alt="USA Flag"class="w-7 h-5 object-cover" class="from-img">
 
-                        <select id="from">
-                            <option value="USD">USD</option>
+                        <select class="dropdown" name="from">
+                            <option value="NPR">NPR</option>
                         </select>
 
                     </div>
@@ -66,12 +66,12 @@
 
                     <label>To</label>
 
-                    <div class="select-container  border rounded-2xl flex p-2">
+                    <div class="select-container-to  border rounded-2xl flex p-2">
 
-                        <img src="" alt="India Flag" class="w-7 h-5 object-cover">
+                        <img src="" alt="India Flag" class="w-7 h-5 object-cover" aria-colspan="to-img">
 
-                        <select id="to">
-                            <option value="INR">INR</option>
+                        <select class="dropdown" name="to">
+                            <option value="USD">USD</option>
                         </select>
 
                     </div>
@@ -81,18 +81,19 @@
             </div>
 
             <!-- Exchange Rate -->
-            <div class="exchange-rate mt-3 font-bold">
-                <p>1 USD = 80 INR</p>
+            <div class=" text mt-3 font-bold">
+                <p ></p>
             </div>
 
             <!-- Convert Button -->
-            <button class="w-full bg-gradient-to-r from-[#4F5BFF] via-[#6A4CFF] to-[#7C3AED] text-white py-3 rounded-xl font-semibold  active:scale-95 transition duration-300 ">
+            <button class=" btn w-full bg-gradient-to-r from-[#4F5BFF] via-[#6A4CFF] to-[#7C3AED] text-white py-3 rounded-xl font-semibold  active:scale-95 transition duration-300 ">
                 Get Exchange Rate
             </button>
 
         </section>
 
     </main>
+ <script src="country.js"></script>
 <script src="script.js"></script>
 </body>
 </html>
